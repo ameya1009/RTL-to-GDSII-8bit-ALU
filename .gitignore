@@ -1,0 +1,37 @@
+# Compilation and Simulation
+*.log
+*.key
+simv*
+csrc/
+DVEfiles/
+novas*
+verdiLog/
+*.fsdb
+*.vpd
+*.vcd
+
+# Synthesis and Physical Design
+*.svf
+*.pvl
+*.syn
+*.mr
+alib-52/
+*.log
+*~
+*.swp
+*.gui*
+*.out
+*.rpt
+WORK/
+*.lib
+*.db
+
+# Vivado / Xilinx
+*.jou
+*.pb
+*.wdb
+.Xil/
+
+# OS Files
+.DS_Store
+Thumbs.db

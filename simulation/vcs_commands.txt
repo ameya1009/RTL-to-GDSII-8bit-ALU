@@ -1,0 +1,8 @@
+# Compile RTL and Testbench
+vcs -full64 -sverilog -debug_access+all +v2k \
+    ../rtl/alu.v \
+    ../tb/alu_tb.sv \
+    -l vcs_compile.log
+
+# Run Simulation
+./simv -ucli -do vcs_run.tcl -l vcs_run.log

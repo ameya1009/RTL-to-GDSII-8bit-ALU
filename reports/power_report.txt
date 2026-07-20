@@ -1,0 +1,29 @@
+****************************************
+Report : power
+	-analysis_effort low
+Design : alu
+Version: S-2021.06
+Date   : Tue Jul 20 22:05:15 2026
+****************************************
+
+Library(s) Used:
+
+    tsmc28_typ (File: /tools/synopsys/libs/tsmc28/lib/tsmc28_typ.db)
+
+Operating Conditions: typical   Library: tsmc28_typ
+Wire Load Model Mode: top
+
+Global Operating Voltage = 1.05 
+Power-specific unit information :
+    Voltage Units = 1 V
+    Capacitance Units = 1.000000 pf
+    Time Units = 1 ns
+    Dynamic Power Units = 1 mW
+    Leakage Power Units = 1 pW
+
+  Cell Internal Power  =   0.145 mW   (70%)
+  Net Switching Power  =   0.062 mW   (30%)
+                         ---------
+Total Dynamic Power    =   0.207 mW  (100%)
+
+Cell Leakage Power     =   15.42 pW

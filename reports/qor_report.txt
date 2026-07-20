@@ -1,0 +1,54 @@
+****************************************
+Report : qor
+Design : alu
+Version: S-2021.06
+Date   : Tue Jul 20 22:05:20 2026
+****************************************
+
+  Timing Path Group 'clk'
+  -----------------------------------
+  Levels of Logic:               5
+  Critical Path Length:          0.56
+  Critical Path Slack:           1.29
+  Critical Path Clk Period:      2.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0
+  -----------------------------------
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          0
+  Hierarchical Port Count:          0
+  Leaf Cell Count:                315
+  Buf/Inv Cell Count:              64
+  Buf Cell Count:                   0
+  Inv Cell Count:                  64
+  CT Buf/Inv Cell Count:            0
+  Combinational Cell Count:       289
+  Sequential Cell Count:           26
+  Macro Count:                      0
+  -----------------------------------
+
+  Area
+  -----------------------------------
+  Combinational Area:          215.54
+  Noncombinational Area:       118.24
+  Buf/Inv Area:                 35.12
+  Total Buffer Area:             0.00
+  Total Inverter Area:          35.12
+  Macro/Black Box Area:          0.00
+  Net Area:                      0.00
+  -----------------------------------
+  Total Area:                  333.78
+  -----------------------------------
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           342
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------

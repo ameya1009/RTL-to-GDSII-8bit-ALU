@@ -1,0 +1,12 @@
+# Open Verdi with compiled database
+verdi -ssf alu_tb.fsdb -nologo &
+
+# Add signals to wave view
+gtkwave -add "alu_tb.clk"
+gtkwave -add "alu_tb.reset_n"
+gtkwave -add "alu_tb.opcode"
+gtkwave -add "alu_tb.a"
+gtkwave -add "alu_tb.b"
+gtkwave -add "alu_tb.result"
+gtkwave -add "alu_tb.zero"
+gtkwave -add "alu_tb.carry_out"
