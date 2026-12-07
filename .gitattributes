@@ -1,0 +1,5 @@
+*.v linguist-language=SystemVerilog
+docs/** linguist-documentation
+reports/** linguist-generated
+simulation/** linguist-documentation
+*.md linguist-documentation
