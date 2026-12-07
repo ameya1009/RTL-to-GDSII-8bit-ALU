@@ -1,0 +1,27 @@
+name: RTL Lint CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  rtl-lint:
+    name: Verilator & Icarus SystemVerilog Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Verilator and Icarus Verilog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y verilator iverilog
+
+      - name: Lint RTL with Verilator
+        run: verilator --lint-only --top-module alu_top rtl/opcode_decoder.v rtl/flag_generator.v rtl/alu.v rtl/alu_top.v
+
+      - name: Compile RTL with Icarus Verilog (-g2012)
+        run: iverilog -g2012 -Wall -tnull rtl/opcode_decoder.v rtl/flag_generator.v rtl/alu.v rtl/alu_top.v
